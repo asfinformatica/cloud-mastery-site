@@ -14,10 +14,10 @@
   <title>Alessandro Falanque – Sua carreira em Cloud, Data & AI</title>
 
   <!-- SEO + compartilhamento (LinkedIn/Instagram) -->
-  <meta name="description" content="Mentoria de carreira em Cloud, Data & AI com quem já atuou em AWS, Google e Accenture. Portfólio, LinkedIn magnético, entrevistas e sua próxima vaga — sem adivinhação." />
+  <meta name="description" content="Do Brasil para uma vaga de Cloud, Data ou AI na Austrália, com método, network e propósito. The AI Career Lab, Mentoria 1:1 Premium e Sprint de Currículo e Entrevista." />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Alessandro Falanque – Sua carreira em Cloud, Data & AI" />
-  <meta property="og:description" content="Mentoria personalizada para você conquistar sua vaga de Cloud / Data Engineer. Método aplicado em projetos reais de mercado." />
+  <meta property="og:description" content="Do Brasil para uma vaga de Cloud, Data ou AI na Austrália, com método, network e propósito." />
   <meta property="og:url" content="https://alessandrofalanque.com/br/" />
   <meta property="og:locale" content="pt_BR" />
   <meta property="og:image" content="https://alessandrofalanque.com/og-cover.png" />
@@ -616,6 +616,16 @@
 
 /* leitura: corpo de texto maior */
 .lead{font-size:clamp(19px,2.1vw,22px)}.card p{font-size:18px}.card ul li{font-size:17px}.proof-card p{font-size:17px}.faq-item p{font-size:17px}.testi p{font-size:18px}.capture p{font-size:18px}
+
+/* Ofertas 2027: ordem fixa (Sprint, Lab, 1:1) e preço no card */
+.cards-grid.offers .card{order:0 !important}
+.cards-grid.offers{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.offer-price-line{font-size:26px;font-weight:800;color:#fff;margin:0}
+.offer-price-line small{font-size:14px;font-weight:600;color:var(--text-muted)}
+.book-row{display:grid;grid-template-columns:180px 1fr;gap:28px;align-items:center;max-width:900px;margin:0 auto}
+.book-row .book-cover{width:180px;max-width:100%;margin:0}
+.soon{max-width:900px;margin:28px auto 0;text-align:center;color:var(--text-muted);font-size:16px}
+@media(max-width:700px){.book-row{grid-template-columns:1fr;text-align:center}.book-row .book-cover{margin:0 auto}}
 </style>
   <!-- Identidade visual compartilhada -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -642,16 +652,16 @@
   {
     "@context": "https://schema.org",
     "@type": "Service",
-    "serviceType": "Mentoria de carreira em Cloud, Data & AI",
-    "name": "Mentoria de Carreira Internacional — Alessandro Falanque",
+    "serviceType": "Mentoria em grupo de carreira em Cloud, Data & AI na Austrália",
+    "name": "The AI Career Lab — Alessandro Falanque",
     "provider": { "@type": "Person", "name": "Alessandro Falanque" },
-    "areaServed": ["BR", "AU"],
-    "url": "https://alessandrofalanque.com/br/mentoria.html",
+    "areaServed": ["AU", "BR"],
+    "url": "https://alessandrofalanque.com/br/ai-career-lab.html",
     "offers": {
       "@type": "Offer",
-      "priceCurrency": "BRL",
-      "price": "4300.00",
-      "url": "https://alessandrofalanque.com/br/mentoria.html"
+      "priceCurrency": "AUD",
+      "price": "1800.00",
+      "url": "https://alessandrofalanque.com/br/ai-career-lab.html"
     }
   }
   </script>
@@ -669,7 +679,8 @@
         </div>
         
         <div class="nav-links" id="navLinks">
-          <a href="#produtos">Produtos</a>
+          <a href="#produtos">Ofertas</a>
+          <a href="/br/ai-career-lab.html">The AI Career Lab</a>
           <a href="#prova">Credibilidade</a>
           <a href="#faq">FAQ</a>
           <a href="https://c4fb32af.sibforms.com/serve/MUIFALM6JK2NDCCirKNHQmJM4tzzB_hkMzft5Mx_C2ymBSSzJp5ldR7ZYImv9NdHRqtgaNODSRn3ItbgN2xc1C2ek45tAM9cEMGdbVDvLTXz0dTuS8_iP9Bfff9aUc5gpMIrGfXO8DMnIbggpGrpmAkXmzEPnStYMdFfy92pbgYJrmFLsGrPW5M6lL_nNbbdHEXBq3f6WS3fiBBtrA==" target="_blank" rel="noopener">Newsletter</a>
@@ -707,95 +718,100 @@
     <section class="hero">
       <div class="container">
         <h1>
-          Sua carreira internacional em <span class="gradient-text">Cloud, Data & AI</span>
+          Do Brasil para uma vaga de <span class="gradient-text">Cloud, Data ou AI</span> na Austrália
         </h1>
 
         <p class="lead">
-          Mentoria de alguém que já fez o caminho: AWS, Google, Accenture e Sydney. Transforme sua
-          experiência em posicionamento, portfólio e estratégia para conquistar oportunidades no mercado internacional.
+          Com método, network e propósito. Mentoria de quem fez o caminho, de AWS em Cape Town a
+          Google e Accenture em São Paulo e estratégia de dados em Sydney, para você conquistar a vaga
+          e construir a vida que veio buscar.
         </p>
 
         <ul class="hero-checks">
           <li>60+ profissionais mentoriados e treinados</li>
           <li>25+ anos de experiência em tecnologia e transformação digital</li>
           <li>Cases em AWS, Google e Accenture</li>
-          <li>Estratégia prática para o mercado internacional</li>
+          <li>Carreira construída na Austrália</li>
         </ul>
 
+        <div class="btn-group" style="margin-top:28px">
+          <a class="btn btn-primary" href="/br/ai-career-lab.html">Conhecer o The AI Career Lab</a>
+          <a class="btn btn-secondary" href="#produtos">Ver todas as opções</a>
+        </div>
       </div>
     </section>
 
     <section class="section" id="produtos">
       <div class="container">
-        <h2>Acelere sua jornada em Cloud, Data &amp; AI</h2>
-        
-        <div class="cards-grid">
-          <!-- Card 1: Mentoria (PRINCIPAL) -->
-          <article class="card featured">
-            <h3 style="margin-top: 20px;">💼 Mentoria de Carreira Internacional</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes da Mentoria de Carreira Internacional">+</button>
-            <p>
-              Um programa individual para quem quer <b>trabalhar fora, remoto ou migrar de área</b> em
-              Cloud / Data & AI. Comigo, você desenha a estratégia, constrói o portfólio certo e treina
-              para as entrevistas — com quem já fez esse caminho (AWS em Cape Town/África do Sul,
-              Google e Accenture em São Paulo/Brasil, e AWS Partner em Sydney/Austrália).
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">Como funciona</p>
-            <ul>
-              <li>6 sessões 1:1 ao vivo (Zoom) ao longo de 6 semanas · com gravações</li>
-              <li>Diagnóstico inicial + plano de carreira sob medida</li>
-              <li>LinkedIn magnético + portfólio revisado por mim</li>
-              <li>Simulações de entrevista com feedback estruturado</li>
-              <li>Plano de 90 dias e acompanhamento entre as sessões</li>
-              <li>Templates prontos: currículo, pitch e e-mails</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/br/mentoria.html" style="flex: 1;">Ver detalhes</a>
-            </div>
-          </article>
+        <h2>Escolha o seu próximo passo</h2>
 
-          <!-- Card 2: Livro -->
+        <div class="cards-grid offers">
+          <!-- Oferta 1: Sprint (entrada) -->
           <article class="card">
-            <h3>📚 Livro: AWS Cloud Engineer</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes do livro AWS Cloud Engineer">+</button>
-            <img class="book-cover" src="/livro-capa.png" alt="Capa do livro Rumo ao Sucesso — AWS Cloud Engineer, de Alessandro Falanque" />
-            <p>
-              <b>Rumo ao Sucesso</b> — um guia prático para iniciar sua carreira como
-              <b>AWS Cloud Engineer</b>, dos fundamentos às certificações.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">O que você vai encontrar</p>
+            <h3 style="margin-top: 20px;">⚡ Sprint de Currículo e Entrevista</h3>
+            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes do Sprint de Currículo e Entrevista">+</button>
+            <p>O primeiro passo, com resultado rápido: currículo e LinkedIn reescritos para a vaga que você quer, e uma simulação de entrevista gravada com feedback.</p>
             <ul>
-              <li>Jornada real e aprendizados de carreira</li>
-              <li>Frameworks e exercícios hands-on</li>
-              <li>Certificações, entrevistas e portfólio</li>
-              <li>Plano prático para acelerar sua empregabilidade</li>
+              <li>2 sessões 1:1 de 60 minutos em 2 semanas</li>
+              <li>Currículo e LinkedIn reescritos para Cloud, Data ou AI</li>
+              <li>1 simulação de entrevista gravada, com feedback</li>
             </ul>
+            <p class="offer-price-line">AUD 390 <small>· R$ 990 no Brasil</small></p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="/br/livro.html">Ver o livro</a>
-              <a class="btn btn-secondary" href="/br/livro.html#sumario">Ver Sumário</a>
+              <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar conversa</a>
             </div>
           </article>
 
-          <!-- Card 3: Mentoria corporativa -->
-          <article class="card clip">
-            <h3>🏢 Mentoria Corporativa</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes da Mentoria Corporativa">+</button>
-            <p>
-              Desenvolva líderes e times de alta performance em Cloud, Data & AI com uma trilha sob medida
-              para os desafios estratégicos e técnicos da sua empresa.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">O que sua empresa recebe</p>
+          <!-- Oferta 2: The AI Career Lab (PRINCIPAL) -->
+          <article class="card featured">
+            <span class="card-flag">Turma fundadora 2027</span>
+            <h3 style="margin-top: 20px;">🧪 The AI Career Lab</h3>
+            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes do The AI Career Lab">+</button>
+            <p><b>Seu caminho para virar AI Expert na Austrália.</b> 6 meses de mentoria em grupo, com no máximo 15 profissionais de TI em transição para Cloud, Data ou AI, convidados que já vivem aqui o resultado que você quer, e um plano executado mês a mês.</p>
             <ul>
-              <li>Treinamento para executivos: C-Level, diretores, senior managers e managers</li>
-              <li>Criação de times ágeis, processos eficientes e governança prática</li>
-              <li>Roadmap de carreira para líderes e profissionais técnicos</li>
-              <li>Treinamento de times técnicos com workshops hands-on e casos reais</li>
-              <li>Diagnóstico de maturidade, plano de capability e indicadores de evolução</li>
+              <li>6 encontros ao vivo, 1 por mês, com convidados</li>
+              <li>4 pilares: propósito, networking, carreira e lifestyle</li>
+              <li>Sessão de boas-vindas 1:1 e Sprint de Currículo incluso</li>
+              <li>Formatura presencial em Sydney</li>
             </ul>
+            <p class="offer-price-line">AUD 1.800 <small>· 6 meses · 15 vagas</small></p>
             <div class="card-actions">
-              <a class="btn btn-primary" href="/br/mentoria-corporativa.html" style="flex: 1;">Ver detalhes</a>
+              <a class="btn btn-primary" href="/br/ai-career-lab.html">Ver como funciona</a>
+              <a class="btn btn-secondary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Aplicar</a>
             </div>
           </article>
+
+          <!-- Oferta 3: Mentoria 1:1 Premium -->
+          <article class="card">
+            <h3 style="margin-top: 20px;">💎 Mentoria 1:1 Premium</h3>
+            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes da Mentoria 1:1 Premium">+</button>
+            <p>Atenção exclusiva e plano técnico sob medida, em duas trilhas: <b>Data Engineer</b> e <b>AI Engineer</b> na AWS.</p>
+            <ul>
+              <li>Carreira: plano, trilha técnica, certificação e posicionamento</li>
+              <li>Interview Ready: simulações de entrevista com placar de evolução</li>
+              <li>Hands-on: projeto real na AWS que vira o seu portfólio</li>
+            </ul>
+            <p class="offer-price-line"><span data-price="one-on-one">AUD 1.800</span> <small>· por programa</small></p>
+            <div class="card-actions">
+              <a class="btn btn-primary" href="/br/mentoria.html">Ver as trilhas</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="livro">
+      <div class="container">
+        <div class="book-row">
+          <img class="book-cover" src="/livro-capa.png" alt="Capa do livro Rumo ao Sucesso — AWS Cloud Engineer, de Alessandro Falanque" />
+          <div>
+            <h3 style="font-size:26px;margin-bottom:8px">📚 Livro: Rumo ao Sucesso — AWS Cloud Engineer</h3>
+            <p style="color:var(--text-secondary)">Um guia prático para iniciar sua carreira como AWS Cloud Engineer, dos fundamentos às certificações, com a minha jornada real, frameworks e exercícios hands-on.</p>
+            <div class="btn-group" style="justify-content:flex-start;margin-top:16px">
+              <a class="btn btn-primary" href="/br/livro.html">Ver o livro</a>
+              <a class="btn btn-secondary" href="/br/livro.html#sumario">Ver sumário</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -842,7 +858,7 @@
             </p>
             <p>
               Nada de teoria solta: você sai com portfólio, posicionamento e um plano concreto para as
-              próximas 12 semanas.
+              próximos meses.
             </p>
             <div class="person-tags">
               <span>AWS</span>
@@ -894,16 +910,16 @@
           <div class="faq-item">
             <h3>❓ Preciso de experiência prévia?</h3>
             <p>
-              Não! Cada produto tem trilha específica para iniciantes e também 
-              aceleração para profissionais experientes que querem subir de nível.
+              Experiência em TI ajuda, mas não precisa ser em Cloud, Data ou AI.
+              Os programas são feitos para quem está em transição para essas áreas.
             </p>
           </div>
           
           <div class="faq-item">
-            <h3>💳 Tem parcelamento?</h3>
+            <h3>💳 Como funciona o pagamento?</h3>
             <p>
-              Sim! Todas as opções aceitam parcelamento via plataforma de pagamento 
-              segura (cartão de crédito ou PayPal).
+              Os programas são pré-pagos. As condições de pagamento são combinadas
+              na conversa inicial.
             </p>
           </div>
           
@@ -918,8 +934,8 @@
           <div class="faq-item">
             <h3>💬 Tem suporte?</h3>
             <p>
-              Mentoria inclui comunidade exclusiva e sessões 1:1. 
-              Workshop tem suporte técnico por 30 dias após conclusão.
+              Sim. O AI Career Lab tem check-in de metas entre os encontros, e a
+              Mentoria 1:1 tem dúvidas pelo WhatsApp durante o programa.
             </p>
           </div>
         </div>
@@ -951,7 +967,7 @@
   <footer>
     <div class="container">
       <p>
-        © 2025 Alessandro Falanque<br>
+        © 2026 Alessandro Falanque<br>
         <a href="mailto:afalanque@gmail.com">afalanque@gmail.com</a><br>
         <a href="https://www.instagram.com/alessandro.falanque/" target="_blank" rel="noopener">Instagram</a> ·
         <a href="https://www.linkedin.com/in/alessandrofalanque/" target="_blank" rel="noopener">LinkedIn</a>
