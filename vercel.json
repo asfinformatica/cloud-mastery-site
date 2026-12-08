@@ -1,17 +1,59 @@
 {
   "redirects": [
-    { "source": "/Livro001.html", "destination": "/br/livro.html", "permanent": true }
+    {
+      "source": "/Livro001.html",
+      "destination": "/br/livro.html",
+      "permanent": true
+    }
   ],
   "rewrites": [
-    { "source": "/mentoria", "destination": "/br/mentoria.html" },
-    { "source": "/br/mentoria-corporativa", "destination": "/br/mentoria-corporativa.html" },
-    { "source": "/au/corporate-mentoring", "destination": "/au/mentoria-corporate.html" },
-    { "source": "/mentoria/en", "destination": "/au/mentoria.html" },
-    { "source": "/workshop", "destination": "/Workshop001.html" },
-    { "source": "/livro", "destination": "/br/livro.html" },
-    { "source": "/livro/en", "destination": "/au/livro.html" },
-    { "source": "/en", "destination": "/au/" },
-    { "source": "/au", "destination": "/au/index.html" },
-    { "source": "/br", "destination": "/br/index.html" }
+    {
+      "source": "/lab",
+      "destination": "/br/ai-career-lab.html"
+    },
+    {
+      "source": "/lab/en",
+      "destination": "/au/ai-career-lab.html"
+    },
+    {
+      "source": "/mentoria",
+      "destination": "/br/mentoria.html"
+    },
+    {
+      "source": "/br/mentoria-corporativa",
+      "destination": "/br/mentoria-corporativa.html"
+    },
+    {
+      "source": "/au/corporate-mentoring",
+      "destination": "/au/mentoria-corporate.html"
+    },
+    {
+      "source": "/mentoria/en",
+      "destination": "/au/mentoria.html"
+    },
+    {
+      "source": "/workshop",
+      "destination": "/Workshop001.html"
+    },
+    {
+      "source": "/livro",
+      "destination": "/br/livro.html"
+    },
+    {
+      "source": "/livro/en",
+      "destination": "/au/livro.html"
+    },
+    {
+      "source": "/en",
+      "destination": "/au/"
+    },
+    {
+      "source": "/au",
+      "destination": "/au/index.html"
+    },
+    {
+      "source": "/br",
+      "destination": "/br/index.html"
+    }
   ]
 }
