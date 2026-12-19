@@ -98,8 +98,10 @@ export default async function handler(req, res) {
       console.error('Brevo error:', brevoText);
       if (tipo === 'trilha_ai_engineer') {
         // Para a isca, o contato é o objetivo: avisa a página em vez de fingir sucesso.
-        let code = ''; try { code = JSON.parse(brevoText).code || ''; } catch (e) {}
-        return res.status(502).json({ error: 'brevo', status: brevoResponse.status, code });
+        let code = '', message = '';
+        try { const j = JSON.parse(brevoText); code = j.code || ''; message = String(j.message || '').slice(0, 160); } catch (e) {}
+        const keyInfo = config.apiKey ? `len ${config.apiKey.length}, ${config.apiKey.slice(0, 8)}...` : 'ausente';
+        return res.status(502).json({ error: 'brevo', status: brevoResponse.status, code, message, key: keyInfo });
       }
       // Continuar mesmo se Brevo falhar, para não bloquear o usuário
     }
