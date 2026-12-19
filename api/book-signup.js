@@ -94,7 +94,13 @@ export default async function handler(req, res) {
     });
 
     if (!brevoResponse.ok) {
-      console.error('Brevo error:', await brevoResponse.text());
+      const brevoText = await brevoResponse.text();
+      console.error('Brevo error:', brevoText);
+      if (tipo === 'trilha_ai_engineer') {
+        // Para a isca, o contato é o objetivo: avisa a página em vez de fingir sucesso.
+        let code = ''; try { code = JSON.parse(brevoText).code || ''; } catch (e) {}
+        return res.status(502).json({ error: 'brevo', status: brevoResponse.status, code });
+      }
       // Continuar mesmo se Brevo falhar, para não bloquear o usuário
     }
 
