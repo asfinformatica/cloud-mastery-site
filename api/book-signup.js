@@ -50,9 +50,9 @@ export default async function handler(req, res) {
         book: { listId: 8, formspreeId: 'xdeokbql' },
         mentoria_individual: { listId: 10 },
         mentoria_corporativa: { listId: 11 },
-        // Isca "Trilha AI Engineer 2027" (/br/material). Crie a lista no Brevo e
-        // coloque o ID na variável de ambiente BREVO_LIST_TRILHA_AI_PT da Vercel.
-        trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || null }
+        // Isca "Trilha AI Engineer 2027" (/br/material): lista #15 do Brevo
+        // (pode ser trocada pela variável BREVO_LIST_TRILHA_AI_PT na Vercel).
+        trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 }
       },
       'en-au': {
         apiKey: process.env.BREVO_API_KEY_EN,
