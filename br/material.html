@@ -99,7 +99,6 @@ body.done #main{display:none}body.done #ok{display:block}
     <form class="lead-form" novalidate>
       <label>Primeiro nome<input type="text" name="FIRSTNAME" autocomplete="given-name" required maxlength="60"></label>
       <label>Seu melhor e-mail<input type="email" name="EMAIL" autocomplete="email" required maxlength="120"></label>
-      <div class="hp" aria-hidden="true"><input type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off"></div>
       <button type="submit">QUERO A TRILHA GRÁTIS</button>
       <p class="msg" role="alert"></p>
       <p class="fine">Você também passa a receber meus e-mails sobre carreira em Data e IA. Sem spam, e dá para sair com um clique.</p>
@@ -168,7 +167,6 @@ var API = '/api/book-signup';
     msg.textContent = '';
     if(!name){ msg.textContent = 'Escreva o seu primeiro nome.'; form.FIRSTNAME.focus(); return; }
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ msg.textContent = 'Confira o seu e-mail.'; form.EMAIL.focus(); return; }
-    if(form.email_address_check.value) return; // robô
     btn.disabled = true; btn.textContent = 'ENVIANDO...';
     if(window.gtag) gtag('event','generate_lead',{lead_source:'trilha_ai_engineer'});
     if(!/alessandrofalanque\.com$/.test(location.hostname)){ showOk(name); return; } // prévia
