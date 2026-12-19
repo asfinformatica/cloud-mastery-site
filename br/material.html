@@ -172,7 +172,12 @@ var API = '/api/book-signup';
     if(!/alessandrofalanque\.com$/.test(location.hostname)){ showOk(name); return; } // prévia
     fetch(API, {method:'POST', headers:{'Content-Type':'application/json'},
       body: JSON.stringify({nome:name, email:email, idioma:'pt-br', tipo:'trilha_ai_engineer'})})
-      .then(function(r){ if(!r.ok) throw new Error(r.status); showOk(name); })
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){
+        if(r.ok){ showOk(name); return; }
+        btn.disabled = false; btn.textContent = 'QUERO A TRILHA GRÁTIS';
+        if(j.error === 'invalid_email'){ msg.textContent = 'Esse e-mail não parece válido. Confira e use um e-mail que você acessa, porque a trilha também vai para ele.'; form.EMAIL.focus(); }
+        else msg.textContent = 'Não consegui enviar. Tente de novo em alguns segundos.';
+      }); })
       .catch(function(){ btn.disabled = false; btn.textContent = 'QUERO A TRILHA GRÁTIS'; msg.textContent = 'Não consegui enviar. Tente de novo em alguns segundos.'; });
   });
 })();

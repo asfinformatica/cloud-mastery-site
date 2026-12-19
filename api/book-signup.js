@@ -1,3 +1,32 @@
+import { promises as dns } from 'node:dns';
+
+// Domínios de e-mail descartável/temporário e erros de digitação comuns.
+const BLOCKED_DOMAINS = new Set([
+  'mailinator.com','guerrillamail.com','10minutemail.com','tempmail.com','temp-mail.org','yopmail.com',
+  'trashmail.com','sharklasers.com','getnada.com','dispostable.com','maildrop.cc','throwawaymail.com',
+  'fakeinbox.com','mintemail.com','emailondeck.com','moakt.com','tempail.com','mohmal.com',
+  'example.com','example.org','example.net','test.com','teste.com','email.com','abc.com','asd.com',
+  'gmial.com','gmai.com','gamil.com','gnail.com','hotmial.com','hotmal.com','outlok.com','yaho.com'
+]);
+
+// Confere formato, domínio bloqueado e se o domínio recebe e-mail (registro MX).
+async function emailLooksReal(email) {
+  const m = /^[^\s@]+@([^\s@]+\.[a-z]{2,})$/i.exec(String(email || '').trim());
+  if (!m) return false;
+  const domain = m[1].toLowerCase();
+  if (BLOCKED_DOMAINS.has(domain)) return false;
+  try {
+    const mx = await Promise.race([
+      dns.resolveMx(domain),
+      new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 3000))
+    ]);
+    return Array.isArray(mx) && mx.some(r => r.exchange && r.exchange !== '.');
+  } catch (e) {
+    // Domínio inexistente ou sem MX: recusa. Falha/timeout de DNS: não bloqueia a pessoa.
+    return !(e.code === 'ENOTFOUND' || e.code === 'ENODATA');
+  }
+}
+
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     return res.status(405).json({ error: 'Method not allowed' });
@@ -7,6 +36,10 @@ export default async function handler(req, res) {
 
   if (!nome || !email || !idioma) {
     return res.status(400).json({ error: 'Missing required fields' });
+  }
+
+  if (tipo === 'trilha_ai_engineer' && !(await emailLooksReal(email))) {
+    return res.status(400).json({ error: 'invalid_email' });
   }
 
   try {
