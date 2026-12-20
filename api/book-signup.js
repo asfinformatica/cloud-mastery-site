@@ -53,8 +53,9 @@ export default async function handler(req, res) {
         // Isca "Trilha AI Engineer 2027" (/br/material): lista #15 do Brevo
         // (pode ser trocada pela variável BREVO_LIST_TRILHA_AI_PT na Vercel).
         trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 },
-        // Isca "Kit Estudos de Caso" (/br/casos): lista própria via BREVO_LIST_CASOS_PT; sem ela, vai para a #15.
-        kit_casos: { listId: Number(process.env.BREVO_LIST_CASOS_PT) || Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 }
+        // Isca "Kit Estudos de Caso" (/br/casos): lista própria via BREVO_LIST_CASOS_PT, que dispara a automação
+        // com o PDF do kit. Sem ela, o contato é salvo sem lista (nunca na #15, que manda o e-mail da Trilha).
+        kit_casos: { listId: Number(process.env.BREVO_LIST_CASOS_PT) || null }
       },
       'en-au': {
         apiKey: process.env.BREVO_API_KEY_EN,
