@@ -38,7 +38,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Missing required fields' });
   }
 
-  if (tipo === 'trilha_ai_engineer' && !(await emailLooksReal(email))) {
+  if ((tipo === 'trilha_ai_engineer' || tipo === 'kit_casos') && !(await emailLooksReal(email))) {
     return res.status(400).json({ error: 'invalid_email' });
   }
 
@@ -52,7 +52,9 @@ export default async function handler(req, res) {
         mentoria_corporativa: { listId: 11 },
         // Isca "Trilha AI Engineer 2027" (/br/material): lista #15 do Brevo
         // (pode ser trocada pela variável BREVO_LIST_TRILHA_AI_PT na Vercel).
-        trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 }
+        trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 },
+        // Isca "Kit Estudos de Caso" (/br/casos): lista própria via BREVO_LIST_CASOS_PT; sem ela, vai para a #15.
+        kit_casos: { listId: Number(process.env.BREVO_LIST_CASOS_PT) || Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 }
       },
       'en-au': {
         apiKey: process.env.BREVO_API_KEY_EN,
