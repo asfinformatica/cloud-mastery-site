@@ -13,6 +13,7 @@
     { "source": "/en", "destination": "/au/" },
     { "source": "/au", "destination": "/au/index.html" },
     { "source": "/br", "destination": "/br/index.html" },
-    { "source": "/br/material", "destination": "/br/material.html" }
+    { "source": "/br/material", "destination": "/br/material.html" },
+    { "source": "/br/casos", "destination": "/br/casos.html" }
   ]
 }
