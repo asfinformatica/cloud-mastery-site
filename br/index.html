@@ -348,6 +348,8 @@
       padding: 28px;
     }
     .testi p { color: var(--text-secondary); font-size: 16px; line-height: 1.7; font-style: italic; }
+    .testi p { text-align: left; }
+    .testi p + p { margin-top: 12px; }
     .testi .who { margin-top: 16px; font-weight: 700; color: var(--text-primary); font-style: normal; font-size: 15px; }
     .testi .role { color: var(--text-muted); font-size: 13px; font-style: normal; }
 
@@ -800,31 +802,6 @@
       </div>
     </section>
 
-    <!-- Depoimentos ocultos até termos provas reais. Para reativar: remova display:none. -->
-    <section class="section" id="depoimentos" style="background: rgba(0, 0, 0, 0.2); display: none;">
-      <div class="container">
-        <h2>Quem já passou pela mentoria</h2>
-        <div class="testi-grid">
-          <!-- TODO: troque pelo depoimento REAL da sua aluna (peça uma frase + nome + cargo/onde foi contratada) -->
-          <div class="testi">
-            <p>"Em poucas semanas meu LinkedIn começou a atrair recrutadores e eu finalmente
-            soube o que colocar no portfólio. Fez toda a diferença na minha transição para dados."</p>
-            <div class="who">— [Nome da aluna]</div>
-            <div class="role">Transição para Data Engineer</div>
-          </div>
-          <div class="testi">
-            <p>"O acompanhamento individual e o plano de 90 dias me deram clareza e direção.
-            Parei de estudar no escuro e passei a agir com estratégia."</p>
-            <div class="who">— [Nome]</div>
-            <div class="role">[Cargo / empresa]</div>
-          </div>
-        </div>
-        <p style="text-align:center; color: var(--text-muted); font-size: 14px; margin-top: 20px;">
-          <!-- Assim que tiver mais resultados, adicione aqui — prova social de aluno converte mais que qualquer bio. -->
-        </p>
-      </div>
-    </section>
-
     <section class="section" id="autor">
       <div class="container">
         <h2>Alessandro Falanque</h2>
@@ -858,7 +835,27 @@
 
     <section class="section" id="prova" style="background: rgba(0, 0, 0, 0.2);">
       <div class="container">
-        <div class="proof-grid">
+        <h2>Quem já passou pela mentoria</h2>
+        <div class="testi-grid" id="depoimentos">
+          <div class="testi">
+            <p>"O Alessandro tem uma qualidade rara: ele não te ensina, ele te coloca no trabalho. Foi ele quem me tirou do ponto em que eu sabia o que cada serviço da AWS faz — Glue, Athena, Redshift, EMR, Kinesis — mas travava no que a entrevista cobra de verdade: qualidade de dados, duplicidade quando um job roda duas vezes, carga no Redshift. Conhecimento eu tinha; prática, não.</p>
+            <p>No Interview Ready ele me treinou até eu conseguir falar sobre o que sabia com segurança, e minha evolução nas simulações foi clara. Agora, no Data Engineer Lab, ele me deu o papel de Data Engineer de verdade: estou construindo uma data platform completa na AWS, de ponta a ponta, e aprendendo na prática a resolver os problemas que só aparecem quando algo quebra.</p>
+            <p>Hoje eu consigo montar um pipeline de CDC e explicar por que um reprocessamento não pode duplicar dados, sei desenhar as camadas bronze, silver e gold e justificar por que cada uma existe, e defendo minhas decisões técnicas numa entrevista — porque fui eu que construí, quebrei e consertei.</p>
+            <p>Mais do que conteúdo, o Alessandro me deu direção e um projeto meu para contar. Se você está nesse ponto de saber a teoria e ainda não conseguir mostrar isso numa entrevista, é com ele que você destrava."</p>
+            <div class="who">— Cris, Sydney - NSW - Australia</div>
+          </div>
+          <div class="testi">
+            <p>"Quando comecei a mentoria com o Alessandro, eu sabia usar apenas as IAs tradicionais, como ChatGPT, Gemini e Claude. Não tinha nenhum conhecimento que me destacasse e muito menos sabia como elas funcionavam por dentro.</p>
+            <p>Desde que iniciei as mentorias, venho seguindo o cronograma de estudos, no qual o meu primeiro desafio foi tirar a certificação AWS AI Practitioner. Com isso, pude entender vários conceitos de IA que eu não dominava, como RAG, LLMs, Machine Learning, GenAI, Prompt Engineering e muitos outros.</p>
+            <p>Hoje, a minha visão do que podemos fazer com inteligência artificial cresceu exponencialmente. Sei que posso usar IA para fazer previsões, identificar objetos por meio de imagens, criar agentes de IA para automações e muito mais. Consigo compreender temas que antes pareciam distantes, venho me aprofundando em Machine Learning e, principalmente, tenho gostado cada vez mais de estudar essa área. Me sinto muito confiante nessa jornada como AI Engineer, ainda mais tendo o privilégio de ser mentorado pelo Alessandro."</p>
+            <div class="who">— Gustavo, Franca - SP - Brasil</div>
+          </div>
+          <div class="testi">
+            <p>"Quando comecei a me interessar por TI, eu estava perdido, sem ponto de partida nenhum. Pesquisava algumas coisas, mas tudo desorganizado, sem nenhum norte. Na mentoria, o Alessandro me ajudou a ver qual área de TI era melhor para mim e me deu toda a direção: os links, os acessos, a divisão dos meus horários e a programação do meu estudo. Antes eu não tinha linha de chegada. Agora eu tenho, e é muito bom saber que não estou caminhando em vão. Sou muito grato por isso."</p>
+            <div class="who">— Matheus, mentoria QA AI Engineer, Arraial do Cabo - RJ, Brasil</div>
+          </div>
+        </div>
+        <div class="proof-grid" style="margin-top:48px">
           <div class="proof-card">
             <h3>🎯 Trajetória</h3>
             <p>
