@@ -208,6 +208,37 @@
 
 /* leitura: corpo de texto maior */
 .lead{font-size:clamp(19px,2.1vw,22px)}.card p{font-size:18px}.card ul li{font-size:17px}.proof-card p{font-size:17px}.faq-item p{font-size:17px}.testi p{font-size:18px}.capture p{font-size:18px}
+
+    /* Ofertas 2027 */
+    .offers-lead{max-width:720px;margin:-28px auto 36px;text-align:center;color:var(--text-secondary);font-size:18px;line-height:1.6}
+    .offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch}
+    .offer{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;position:relative}
+    .offer.featured{border-color:var(--accent-purple);box-shadow:0 0 0 1px var(--accent-purple),0 12px 32px rgba(167,139,250,.18)}
+    .offer .tag{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--accent-purple)}
+    .offer h3{font-size:24px;font-weight:800;color:var(--text-primary);margin:0}
+    .offer p,.offer li,.offers-lead,.more a{text-align:left}.offers-lead{text-align:center}
+    .offer .promise{color:var(--text-primary);font-size:17px;line-height:1.5;font-weight:600;margin:0}
+    .offer .for{color:var(--text-muted);font-size:14.5px;line-height:1.5;margin:0}
+    .offer ul{list-style:none;padding:0;margin:4px 0;display:flex;flex-direction:column;gap:9px}
+    .offer li{color:var(--text-secondary);font-size:15px;line-height:1.45;padding-left:26px;position:relative}
+    .offer li::before{content:"✓";position:absolute;left:0;color:#22c55e;font-weight:800}
+    .offer .price{margin-top:auto;padding-top:14px;border-top:1px solid var(--card-border)}
+    .offer .price b{display:block;font-size:30px;font-weight:800;color:var(--text-primary);line-height:1.1}
+    .offer .price span{font-size:13.5px;color:var(--text-muted)}
+    .offer .btn{width:100%;text-align:center;justify-content:center}
+    .offers-help{text-align:center;color:var(--text-secondary);margin:28px auto 0;font-size:16px}
+    .offers-help a{color:var(--text-primary);font-weight:700}
+    .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
+    .more a{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.03);border:1px solid var(--card-border);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--text-secondary);font-size:15px;line-height:1.45}
+    .more a:hover{border-color:rgba(96,165,250,.35)}
+    .more img{width:46px;height:auto;border-radius:4px;flex:none}
+    .more b{color:var(--text-primary);display:block;font-size:16px}
+    .flag-todo{background:#facc15;color:#111;font-weight:800;font-size:12px;padding:2px 6px;border-radius:4px}
+
+    /* depoimentos iguais ao /br/: um embaixo do outro */
+    .testi-grid{display:grid;grid-template-columns:1fr;gap:24px;max-width:820px;margin:0 auto}
+    .testi p{text-align:left}
+    .testi p + p{margin-top:12px}
 </style>
   <!-- Identidade visual compartilhada -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -312,110 +343,45 @@
 
       </div>
     </section>
-
     <section class="section" id="products">
       <div class="container">
-        <h2>Choose your next step</h2>
-
-        <div class="cards-grid">
-          <!-- Card 1: Mentoring (PRIMARY) -->
-          <article class="card featured">
-            <h3 style="margin-top: 20px;">💼 International Career Mentoring</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Open International Career Mentoring details">+</button>
-            <p>
-              An individual program for people aiming to <b>work abroad, go remote or switch fields</b> in
-              Cloud / Data & AI. Together we shape your strategy, build the right portfolio and rehearse
-              your interviews — with someone who's walked the path (AWS in Cape Town/South Africa,
-              Google &amp; Accenture in São Paulo/Brazil, and AWS Partner in Sydney/Australia).
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">How it works</p>
-            <ul>
-              <li>6 live 1:1 sessions (Zoom) over 6 weeks · with recordings</li>
-              <li>Initial diagnosis + tailored career plan</li>
-              <li>Magnetic LinkedIn + portfolio reviewed by me</li>
-              <li>Mock interviews with structured feedback</li>
-              <li>90-day plan and support between sessions</li>
-              <li>Ready-to-use templates: resume, pitch and emails</li>
-            </ul>
-            <div class="card-actions">
-              <!-- TODO: replace with your real Calendly/Cal.com link -->
-              <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Book a chat</a>
-              <a class="btn btn-secondary" href="/au/mentoria.html">See details</a>
-            </div>
+        <h2>1:1 mentoring in Data & AI</h2>
+        <p class="offers-lead">Three formats, all one-on-one with me. Choose by where you are: direction, interviews or a real project.</p>
+        <div class="offers">
+          <article class="offer featured">
+            <span class="tag">Most popular</span>
+            <h3>Data Eng Mentoring</h3>
+            <p class="promise">The direct path to becoming a Data Engineer, without studying everything.</p>
+            <p class="for">For people moving into or growing in Data Engineering, AI Engineering or QA with AI.</p>
+            <ul><li>Written diagnosis with your gaps prioritised</li><li>A closed study plan, one course at a time, with dates</li><li>A portfolio project born from a real problem, taken to AWS</li><li>LinkedIn, resume and a Data Engineer narrative</li><li>A 90-day plan with follow-up</li></ul>
+            <div class="price"><b>AUD 2,400</b></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Book a diagnosis call</a>
           </article>
-
-          <!-- Card 2: Book -->
-          <article class="card">
-            <h3>📚 Book: AWS Cloud Engineer</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Open AWS Cloud Engineer book details">+</button>
-            <img class="book-cover" src="/livro-capa.png" alt="Cover of the book Rumo ao Sucesso — AWS Cloud Engineer by Alessandro Falanque" />
-            <p>
-              <b>A practical guide to starting your career as an AWS Cloud Engineer</b>, from cloud
-              fundamentals to certifications.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">What you'll find</p>
-            <ul>
-              <li>Real career journey and lessons learned</li>
-              <li>Practical frameworks and hands-on exercises</li>
-              <li>Certifications, interviews and portfolio</li>
-              <li>A practical plan to accelerate your employability</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/au/livro.html">See the book</a>
-              <a class="btn btn-secondary" href="/au/livro.html#contents">See Contents</a>
-            </div>
+          <article class="offer">
+            <span class="tag">Interviews</span>
+            <h3>Interview Ready</h3>
+            <p class="promise">Walk in prepared. Train with someone who has interviewed 1,000+ candidates.</p>
+            <p class="for">For people who have the technical base but freeze, blank or lose their English in interviews.</p>
+            <ul><li>8 one-hour sessions, run in English</li><li>A 0 to 3 score from session 1 to session 8</li><li>A bank of 20 technical questions and 4 to 6 STAR stories</li><li>Two recorded mock interviews, before and after</li></ul>
+            <div class="price"><b>AUD 1,500</b><span>up to 2 instalments</span></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Book a diagnosis call</a>
           </article>
-
-          <!-- Card 3: Corporate mentoring -->
-          <article class="card clip">
-            <h3>🏢 Corporate Mentoring</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Open Corporate Mentoring details">+</button>
-            <p>
-              Build high-performing leaders and teams in Cloud, Data & AI with a tailored track for
-              your company's strategic and technical challenges.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">What your company gets</p>
-            <ul>
-              <li>Training for executives: C-Level, directors, senior managers and managers</li>
-              <li>Agile teams, efficient processes and practical governance</li>
-              <li>Career roadmaps for leaders and technical professionals</li>
-              <li>Technical team training with hands-on workshops and real-world cases</li>
-              <li>Maturity assessment, capability plan and progress indicators</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/au/mentoria-corporate.html">Explore the solution</a>
-              <a class="btn btn-secondary" href="mailto:afalanque@gmail.com">Talk about your team</a>
-            </div>
+          <article class="offer">
+            <span class="tag">Hands-on</span>
+            <h3>Data Engineer Lab</h3>
+            <p class="promise">Get real experience on a 100% hands-on project, with me as your architect.</p>
+            <p class="for">For people who need a real project to talk about in interviews.</p>
+            <ul><li>A complete data platform on AWS in 8 weeks</li><li>A weekly delivery with acceptance criteria</li><li>One production incident every week</li><li>Repo, diagram, runbook and a 2-minute pitch</li></ul>
+            <div class="price"><b>AUD 1,800</b></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Book a diagnosis call</a>
           </article>
         </div>
+        <p class="offers-help">Not sure which one fits? In a 30-minute call I will tell you, and I will also tell you if none does. <a href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Book a call</a></p>
+        <div class="more"><a href="/au/livro.html"><img src="/livro-capa.png" alt=""><span><b>Book: AWS Cloud Engineer</b>A practical guide to starting your career in Cloud.</span></a><a href="/au/mentoria-corporate.html"><span><b>Corporate mentoring</b>Tailored Cloud, Data & AI tracks for leaders and teams.</span></a></div>
       </div>
     </section>
 
-    <!-- Testimonials hidden until we have real proof. To re-enable: remove display:none. -->
-    <section class="section" id="testimonials" style="background: rgba(0, 0, 0, 0.2); display: none;">
-      <div class="container">
-        <h2>From people I've mentored</h2>
-        <div class="testi-grid">
-          <!-- TODO: replace with your REAL mentee testimonial (ask for a sentence + name + role/where they were hired) -->
-          <div class="testi">
-            <p>"Within weeks my LinkedIn started attracting recruiters and I finally knew what to put in
-            my portfolio. It made all the difference in my move into data."</p>
-            <div class="who">— [Mentee name]</div>
-            <div class="role">Transition into Data Engineering</div>
-          </div>
-          <div class="testi">
-            <p>"The one-on-one guidance and the 90-day plan gave me clarity and direction. I stopped
-            studying in the dark and started acting with a strategy."</p>
-            <div class="who">— [Name]</div>
-            <div class="role">[Role / company]</div>
-          </div>
-        </div>
-        <p style="text-align:center; color: var(--text-muted); font-size: 14px; margin-top: 20px;">
-          <!-- Add more as you get results — mentee social proof converts better than any bio. -->
-        </p>
-      </div>
-    </section>
-
+    
     <section class="section" id="about">
       <div class="container">
         <h2>Alessandro Falanque</h2>
@@ -447,31 +413,30 @@
       </div>
     </section>
 
-    <section class="section" aria-labelledby="newsletter-title">
-      <div class="container">
-        <div class="newsletter-cta">
-          <div>
-            <h2 id="newsletter-title">Subscribe to my newsletter</h2>
-            <p>Get practical ideas every week about Cloud, Data &amp; AI, international careers and new opportunities.</p>
-            <small>Useful content, no clutter · unsubscribe anytime</small>
-          </div>
-          <form class="newsletter-form" action="https://c4fb32af.sibforms.com/serve/MUIFALM6JK2NDCCirKNHQmJM4tzzB_hkMzft5Mx_C2ymBSSzJp5ldR7ZYImv9NdHRqtgaNODSRn3ItbgN2xc1C2ek45tAM9cEMGdbVDvLTXz0dTuS8_iP9Bfff9aUc5gpMIrGfXO8DMnIbggpGrpmAkXmzEPnStYMdFfy92pbgYJrmFLsGrPW5M6lL_nNbbdHEXBq3f6WS3fiBBtrA==" method="POST" target="newsletter-response-au">
-            <input type="email" name="EMAIL" placeholder="you@email.com" autocomplete="email" required aria-label="Your email" />
-            <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" />
-            <input type="hidden" name="locale" value="en" />
-            <button class="btn btn-primary" type="submit">Subscribe now</button>
-            <p class="newsletter-status" role="status" aria-live="polite"></p>
-            <iframe name="newsletter-response-au" title="Newsletter signup result"></iframe>
-          </form>
-        </div>
-      </div>
-    </section>
-
     <section class="section" id="proof" style="background: rgba(0, 0, 0, 0.2);">
       <div class="container">
-        <h2>Credibility & Results</h2>
-
-        <div class="proof-grid">
+        <h2>From people I've mentored</h2>
+        <div class="testi-grid" id="testimonials">
+          <div class="testi">
+            <p>"Alessandro has a rare quality: he doesn't just teach you, he puts you to work. He's the one who got me past the point where I knew what every AWS service does (Glue, Athena, Redshift, EMR, Kinesis) but froze on what interviews really test: data quality, duplicates when a job runs twice, loading data into Redshift. I had the knowledge; I didn't have the practice.</p>
+            <p>In Interview Ready he trained me until I could talk about what I knew with confidence, and my progress in the mock interviews was clear. Now, in the Data Engineer Lab, he gave me the role of a real Data Engineer: I'm building a complete data platform on AWS, end to end, and learning hands-on how to solve the problems that only show up when something breaks.</p>
+            <p>Today I can build a CDC pipeline and explain why reprocessing must never duplicate data, I can design the bronze, silver and gold layers and justify why each one exists, and I can defend my technical decisions in an interview, because I'm the one who built it, broke it and fixed it.</p>
+            <p>More than content, Alessandro gave me direction and a project of my own to talk about. If you know the theory but still can't show it in an interview, he's the one who will get you unstuck."</p>
+            <div class="who">— Cris, Sydney - NSW - Australia</div>
+          </div>
+          <div class="testi">
+            <p>"When I started the mentoring with Alessandro, I only knew how to use the mainstream AI tools, like ChatGPT, Gemini and Claude. I had no knowledge that made me stand out, let alone any idea of how they work on the inside.</p>
+            <p>Since I started the mentoring, I've been following the study schedule, and my first challenge was earning the AWS AI Practitioner certification. That helped me understand many AI concepts I didn't know, like RAG, LLMs, Machine Learning, GenAI, Prompt Engineering and many others.</p>
+            <p>Today, my view of what we can do with artificial intelligence has grown exponentially. I know I can use AI to make predictions, identify objects in images, build AI agents for automation and much more. I can understand topics that used to feel distant, I've been going deeper into Machine Learning and, above all, I enjoy studying this field more and more. I feel very confident on this journey as an AI Engineer, especially having the privilege of being mentored by Alessandro."</p>
+            <div class="who">— Gustavo, Franca - SP - Brasil</div>
+          </div>
+          <div class="testi">
+            <p>"When I first got interested in IT, I was lost, with no starting point at all. I searched for a few things, but it was all disorganised, with no direction. In the mentoring, Alessandro helped me see which area of IT was best for me and gave me all the direction I needed: the links, the access, how to split my hours and how to plan my studies. Before, I had no finish line. Now I do, and it's great to know I'm not walking in vain. I'm very grateful for that."</p>
+            <div class="who">— Matheus, QA AI Engineer mentoring, Arraial do Cabo - RJ, Brasil</div>
+          </div>
+          <p class="role" style="text-align:center">Testimonials translated from Portuguese.</p>
+        </div>
+        <div class="proof-grid" style="margin-top:48px">
           <div class="proof-card">
             <h3>🎯 Track record</h3>
             <p>
@@ -499,6 +464,7 @@
       </div>
     </section>
 
+    
     <section class="section" id="faq">
       <div class="container">
         <h2>Frequently Asked Questions</h2>
@@ -534,6 +500,27 @@
               The workshop includes technical support for 30 days after completion.
             </p>
           </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="section" aria-labelledby="newsletter-title">
+      <div class="container">
+        <div class="newsletter-cta">
+          <div>
+            <h2 id="newsletter-title">Subscribe to my newsletter</h2>
+            <p>Get practical ideas every week about Cloud, Data &amp; AI, international careers and new opportunities.</p>
+            <small>Useful content, no clutter · unsubscribe anytime</small>
+          </div>
+          <form class="newsletter-form" action="https://c4fb32af.sibforms.com/serve/MUIFALM6JK2NDCCirKNHQmJM4tzzB_hkMzft5Mx_C2ymBSSzJp5ldR7ZYImv9NdHRqtgaNODSRn3ItbgN2xc1C2ek45tAM9cEMGdbVDvLTXz0dTuS8_iP9Bfff9aUc5gpMIrGfXO8DMnIbggpGrpmAkXmzEPnStYMdFfy92pbgYJrmFLsGrPW5M6lL_nNbbdHEXBq3f6WS3fiBBtrA==" method="POST" target="newsletter-response-au">
+            <input type="email" name="EMAIL" placeholder="you@email.com" autocomplete="email" required aria-label="Your email" />
+            <input type="text" name="email_address_check" value="" class="input--hidden" tabindex="-1" autocomplete="off" />
+            <input type="hidden" name="locale" value="en" />
+            <button class="btn btn-primary" type="submit">Subscribe now</button>
+            <p class="newsletter-status" role="status" aria-live="polite"></p>
+            <iframe name="newsletter-response-au" title="Newsletter signup result"></iframe>
+          </form>
         </div>
       </div>
     </section>
