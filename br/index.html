@@ -620,6 +620,33 @@
 
 /* leitura: corpo de texto maior */
 .lead{font-size:clamp(19px,2.1vw,22px)}.card p{font-size:18px}.card ul li{font-size:17px}.proof-card p{font-size:17px}.faq-item p{font-size:17px}.testi p{font-size:18px}.capture p{font-size:18px}
+
+    /* Ofertas 2027 */
+    .offers-lead{max-width:720px;margin:-28px auto 36px;text-align:center;color:var(--text-secondary);font-size:18px;line-height:1.6}
+    .offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px;align-items:stretch}
+    .offer{background:var(--card-bg);border:1px solid var(--card-border);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;position:relative}
+    .offer.featured{border-color:var(--accent-purple);box-shadow:0 0 0 1px var(--accent-purple),0 12px 32px rgba(167,139,250,.18)}
+    .offer .tag{font-size:12px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;color:var(--accent-purple)}
+    .offer h3{font-size:24px;font-weight:800;color:var(--text-primary);margin:0}
+    .offer p,.offer li,.offers-lead,.more a{text-align:left}.offers-lead{text-align:center}
+    .offer .promise{color:var(--text-primary);font-size:17px;line-height:1.5;font-weight:600;margin:0}
+    .offer .for{color:var(--text-muted);font-size:14.5px;line-height:1.5;margin:0}
+    .offer ul{list-style:none;padding:0;margin:4px 0;display:flex;flex-direction:column;gap:9px}
+    .offer li{color:var(--text-secondary);font-size:15px;line-height:1.45;padding-left:26px;position:relative}
+    .offer li::before{content:"✓";position:absolute;left:0;color:#22c55e;font-weight:800}
+    .offer .price{margin-top:auto;padding-top:14px;border-top:1px solid var(--card-border)}
+    .offer .price b{display:block;font-size:30px;font-weight:800;color:var(--text-primary);line-height:1.1}
+    .offer .price span{font-size:13.5px;color:var(--text-muted)}
+    .offer .btn{width:100%;text-align:center;justify-content:center}
+    .offers-help{text-align:center;color:var(--text-secondary);margin:28px auto 0;font-size:16px}
+    .offers-help a{color:var(--text-primary);font-weight:700}
+    .more{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px;margin-top:40px}
+    .more a{display:flex;gap:16px;align-items:center;background:rgba(255,255,255,.03);border:1px solid var(--card-border);border-radius:16px;padding:18px 20px;text-decoration:none;color:var(--text-secondary);font-size:15px;line-height:1.45}
+    .more a:hover{border-color:rgba(96,165,250,.35)}
+    .more img{width:46px;height:auto;border-radius:4px;flex:none}
+    .more b{color:var(--text-primary);display:block;font-size:16px}
+    .flag-todo{background:#facc15;color:#111;font-weight:800;font-size:12px;padding:2px 6px;border-radius:4px}
+.proof-card p{text-align:left}
 </style>
   <!-- Identidade visual compartilhada -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -711,96 +738,62 @@
     <section class="hero">
       <div class="container">
         <h1>
-          Sua carreira internacional em <span class="gradient-text">Cloud, Data & AI</span>
+          Sua carreira em <span class="gradient-text">Data & IA</span>, do plano à entrevista
         </h1>
 
         <p class="lead">
-          Mentoria de alguém que já fez o caminho: AWS, Google, Accenture e Sydney. Transforme sua
-          experiência em posicionamento, portfólio e estratégia para conquistar oportunidades no mercado internacional.
+          Mentoria individual com quem está do outro lado da mesa: ex-AWS, Google Partner e Accenture, hoje Head de Data Strategy em Sydney. Você sai com um plano fechado, um projeto para mostrar e respostas prontas para a entrevista.
         </p>
 
         <ul class="hero-checks">
-          <li>60+ profissionais mentoriados e treinados</li>
-          <li>25+ anos de experiência em tecnologia e transformação digital</li>
-          <li>Cases em AWS, Google e Accenture</li>
-          <li>Estratégia prática para o mercado internacional</li>
+          <li>Mais de 1.000 candidatos entrevistados</li>
+          <li>250+ profissionais treinados, contratados e mentorados</li>
+          <li>25+ anos em tecnologia e dados</li>
+          <li>Mentoria 1:1, sempre comigo</li>
         </ul>
+
+        <div class="btn-group" style="justify-content:center;margin-top:28px">
+          <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar call de diagnóstico</a>
+          <a class="btn btn-secondary" href="#produtos">Ver as mentorias</a>
+        </div>
 
       </div>
     </section>
-
     <section class="section" id="produtos">
       <div class="container">
-        <h2>Acelere sua jornada em Cloud, Data &amp; AI</h2>
-        
-        <div class="cards-grid">
-          <!-- Card 1: Mentoria (PRINCIPAL) -->
-          <article class="card featured">
-            <h3 style="margin-top: 20px;">💼 Mentoria de Carreira Internacional</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes da Mentoria de Carreira Internacional">+</button>
-            <p>
-              Um programa individual para quem quer <b>trabalhar fora, remoto ou migrar de área</b> em
-              Cloud / Data & AI. Comigo, você desenha a estratégia, constrói o portfólio certo e treina
-              para as entrevistas — com quem já fez esse caminho (AWS em Cape Town/África do Sul,
-              Google e Accenture em São Paulo/Brasil, e AWS Partner em Sydney/Austrália).
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">Como funciona</p>
-            <ul>
-              <li>6 sessões 1:1 ao vivo (Zoom) ao longo de 6 semanas · com gravações</li>
-              <li>Diagnóstico inicial + plano de carreira sob medida</li>
-              <li>LinkedIn magnético + portfólio revisado por mim</li>
-              <li>Simulações de entrevista com feedback estruturado</li>
-              <li>Plano de 90 dias e acompanhamento entre as sessões</li>
-              <li>Templates prontos: currículo, pitch e e-mails</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/br/mentoria.html" style="flex: 1;">Ver detalhes</a>
-            </div>
+        <h2>Mentoria individual em Data & IA</h2>
+        <p class="offers-lead">Três formatos, todos 1:1 comigo. Escolha pelo seu momento: direção, entrevista ou projeto.</p>
+        <div class="offers">
+          <article class="offer featured">
+            <span class="tag">Mais procurada</span>
+            <h3>Data Eng Mentoring</h3>
+            <p class="promise">O caminho direto para virar Data Engineer, sem estudar tudo.</p>
+            <p class="for">Para quem quer entrar ou crescer em Data Engineering, AI Engineering ou QA com IA.</p>
+            <ul><li>Diagnóstico escrito com seus gaps priorizados</li><li>Cronograma fechado, um curso por vez, com datas</li><li>Projeto de portfólio que nasce de um problema real e vai até a AWS</li><li>LinkedIn, currículo e narrativa de Data Engineer</li><li>Plano de 90 dias com acompanhamento</li></ul>
+            <div class="price"><b>R$ 4.500</b><span>no Pix · ou R$ 4.800 em até 10x</span></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar call de diagnóstico</a>
           </article>
-
-          <!-- Card 2: Livro -->
-          <article class="card">
-            <h3>📚 Livro: AWS Cloud Engineer</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes do livro AWS Cloud Engineer">+</button>
-            <img class="book-cover" src="/livro-capa.png" alt="Capa do livro Rumo ao Sucesso — AWS Cloud Engineer, de Alessandro Falanque" />
-            <p>
-              <b>Rumo ao Sucesso</b> — um guia prático para iniciar sua carreira como
-              <b>AWS Cloud Engineer</b>, dos fundamentos às certificações.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">O que você vai encontrar</p>
-            <ul>
-              <li>Jornada real e aprendizados de carreira</li>
-              <li>Frameworks e exercícios hands-on</li>
-              <li>Certificações, entrevistas e portfólio</li>
-              <li>Plano prático para acelerar sua empregabilidade</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/br/livro.html">Ver o livro</a>
-              <a class="btn btn-secondary" href="/br/livro.html#sumario">Ver Sumário</a>
-            </div>
+          <article class="offer">
+            <span class="tag">Entrevista</span>
+            <h3>Interview Ready</h3>
+            <p class="promise">Chegue preparado. Treine com quem já entrevistou mais de 1.000 candidatos.</p>
+            <p class="for">Para quem já tem a base técnica e trava, esquece ou muda de idioma na entrevista.</p>
+            <ul><li>6 sessões de 1 hora, conduzidas em inglês</li><li>Placar de 0 a 3 da sessão 1 à 6</li><li>Banco de 20 perguntas técnicas e 4 a 6 histórias STAR</li><li>Duas simulações gravadas, antes e depois</li></ul>
+            <div class="price"><b>Valor sob consulta</b><span>condições na call de diagnóstico</span></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar call de diagnóstico</a>
           </article>
-
-          <!-- Card 3: Mentoria corporativa -->
-          <article class="card clip">
-            <h3>🏢 Mentoria Corporativa</h3>
-            <button class="product-toggle" type="button" aria-expanded="false" aria-label="Abrir detalhes da Mentoria Corporativa">+</button>
-            <p>
-              Desenvolva líderes e times de alta performance em Cloud, Data & AI com uma trilha sob medida
-              para os desafios estratégicos e técnicos da sua empresa.
-            </p>
-            <p class="eyebrow" style="margin:10px 0 0;">O que sua empresa recebe</p>
-            <ul>
-              <li>Treinamento para executivos: C-Level, diretores, senior managers e managers</li>
-              <li>Criação de times ágeis, processos eficientes e governança prática</li>
-              <li>Roadmap de carreira para líderes e profissionais técnicos</li>
-              <li>Treinamento de times técnicos com workshops hands-on e casos reais</li>
-              <li>Diagnóstico de maturidade, plano de capability e indicadores de evolução</li>
-            </ul>
-            <div class="card-actions">
-              <a class="btn btn-primary" href="/br/mentoria-corporativa.html" style="flex: 1;">Ver detalhes</a>
-            </div>
+          <article class="offer">
+            <span class="tag">Hands-on</span>
+            <h3>Data Engineer Lab</h3>
+            <p class="promise">Ganhe experiência real num projeto 100% hands-on, comigo como seu arquiteto.</p>
+            <p class="for">Para quem precisa de um projeto de verdade para contar na entrevista.</p>
+            <ul><li>Data platform completa na AWS em 6 sessões</li><li>Entrega semanal com critério de aceite</li><li>Um incidente de produção por semana</li><li>Repositório, diagrama, runbook e pitch em inglês</li></ul>
+            <div class="price"><b>Valor sob consulta</b><span>condições na call de diagnóstico</span></div>
+            <a class="btn btn-primary" href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar call de diagnóstico</a>
           </article>
         </div>
+        <p class="offers-help">Não sabe qual faz sentido? Em 30 minutos de call eu te digo, e digo também se nenhuma fizer. <a href="https://calendly.com/afalanque/30-minutes-meeting" target="_blank" rel="noopener">Agendar call</a></p>
+        <div class="more"><a href="/br/livro.html"><img src="/livro-capa.png" alt=""><span><b>Livro: AWS Cloud Engineer</b>Rumo ao Sucesso, o guia prático para começar em Cloud.</span></a><a href="/br/mentoria-corporativa.html"><span><b>Mentoria corporativa</b>Trilhas sob medida em Cloud, Data & AI para líderes e times.</span></a></div>
       </div>
     </section>
 
@@ -827,7 +820,7 @@
               <span>AWS</span>
               <span>Google Partner</span>
               <span>Accenture</span>
-              <span>60+ profissionais formados</span>
+              <span>250+ profissionais treinados, contratados e mentorados</span>
               <span>Sydney · Austrália</span>
             </div>
           </div>
@@ -869,8 +862,9 @@
           <div class="proof-card">
             <h3>📊 Resultados</h3>
             <p>
-              Time formado com 60+ profissionais, migrações enterprise multi-cloud, 
-              automações premiadas e clientes enterprise consolidados.
+              <span style="display:block;margin-bottom:10px"><b>+250 profissionais</b> treinados, contratados e mentorados ao longo da carreira.</span>
+              <span style="display:block;margin-bottom:10px"><b>+1.000 candidatos</b> entrevistados.</span>
+              <span style="display:block"><b>Times e práticas</b> criados em Cloud, Data &amp; AI e Produtos, com migrações enterprise multi-cloud e automações premiadas.</span>
             </p>
           </div>
           
@@ -884,42 +878,34 @@
         </div>
       </div>
     </section>
-
     <section class="section" id="faq">
       <div class="container">
         <h2>Perguntas Frequentes</h2>
-        
+
         <div class="faq-grid">
           <div class="faq-item">
             <h3>❓ Preciso de experiência prévia?</h3>
-            <p>
-              Não! Cada produto tem trilha específica para iniciantes e também 
-              aceleração para profissionais experientes que querem subir de nível.
-            </p>
+            <p>Não. Se você está começando do zero, a mentoria começa pela escolha da área e pelo plano de estudo. Interview Ready e Data Engineer Lab pedem base de dados e SQL; a call de diagnóstico diz qual é o seu caso.</p>
           </div>
-          
+
           <div class="faq-item">
-            <h3>💳 Tem parcelamento?</h3>
-            <p>
-              Sim! Todas as opções aceitam parcelamento via plataforma de pagamento 
-              segura (cartão de crédito ou PayPal).
-            </p>
+            <h3>🧭 Qual a diferença entre as três mentorias?</h3>
+            <p>Data Eng Mentoring resolve direção, estudo e portfólio. Interview Ready prepara você para passar na entrevista. Data Engineer Lab te dá um projeto real na AWS para contar. Todas são individuais, comigo.</p>
           </div>
-          
+
           <div class="faq-item">
-            <h3>✅ Qual a garantia?</h3>
-            <p>
-              7 dias de garantia incondicional para livro e workshop. 
-              Mentorias seguem contrato específico com termos detalhados.
-            </p>
+            <h3>💳 Como funciona o pagamento?</h3>
+            <p>Data Eng Mentoring: R$ 4.500 no Pix ou R$ 4.800 em até 10x no cartão. As condições de cada formato são confirmadas na call, antes de qualquer pagamento.</p>
           </div>
-          
+
           <div class="faq-item">
-            <h3>💬 Tem suporte?</h3>
-            <p>
-              Mentoria inclui comunidade exclusiva e sessões 1:1. 
-              Workshop tem suporte técnico por 30 dias após conclusão.
-            </p>
+            <h3>✅ Tem garantia?</h3>
+            <p>O livro tem 7 dias de garantia incondicional. As mentorias seguem contrato com escopo, entregas e termos por escrito. Não prometo contratação: prometo processo, feedback direto e um plano aplicável.</p>
+          </div>
+
+          <div class="faq-item">
+            <h3>📅 Como eu começo?</h3>
+            <p>Pela call de diagnóstico de 30 minutos. Eu entendo onde você está e digo qual formato faz sentido, ou se nenhum faz.</p>
           </div>
         </div>
       </div>
