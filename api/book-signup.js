@@ -90,7 +90,7 @@ export default async function handler(req, res) {
         email: email,
         firstName: nome,
         phone: telefone || null,
-        attributes: { FIRSTNAME: nome },
+        attributes: { NOME: nome, FIRSTNAME: nome }, // a conta do Brevo usa NOME (PT); os e-mails leem contact.NOME
         listIds: config.listId ? [config.listId] : [],
         updateEnabled: true
       })
