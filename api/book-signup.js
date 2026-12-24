@@ -38,7 +38,7 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Missing required fields' });
   }
 
-  if ((tipo === 'trilha_ai_engineer' || tipo === 'kit_casos') && !(await emailLooksReal(email))) {
+  if ((tipo === 'trilha_ai_engineer' || tipo === 'kit_casos' || tipo === 'repos_github') && !(await emailLooksReal(email))) {
     return res.status(400).json({ error: 'invalid_email' });
   }
 
@@ -55,7 +55,10 @@ export default async function handler(req, res) {
         trilha_ai_engineer: { listId: Number(process.env.BREVO_LIST_TRILHA_AI_PT) || 15 },
         // Isca "Kit Estudos de Caso" (/br/casos): lista #16 "Kit Estudos de Caso" do Brevo, que dispara a
         // automação "Kit Casos - Entrega" com o PDF do kit (pode ser trocada por BREVO_LIST_CASOS_PT na Vercel).
-        kit_casos: { listId: Number(process.env.BREVO_LIST_CASOS_PT) || 16 }
+        kit_casos: { listId: Number(process.env.BREVO_LIST_CASOS_PT) || 16 },
+        // Isca "10 repositórios no GitHub" (/br/github). Sem BREVO_LIST_REPOS_PT o contato
+        // entra no Brevo sem lista (não dispara a automação das outras iscas).
+        repos_github: { listId: Number(process.env.BREVO_LIST_REPOS_PT) || null }
       },
       'en-au': {
         apiKey: process.env.BREVO_API_KEY_EN,
@@ -99,7 +102,7 @@ export default async function handler(req, res) {
     if (!brevoResponse.ok) {
       const brevoText = await brevoResponse.text();
       console.error('Brevo error:', brevoText);
-      if (tipo === 'trilha_ai_engineer') {
+      if (tipo === 'trilha_ai_engineer' || tipo === 'repos_github') {
         // Para a isca, o contato é o objetivo: avisa a página em vez de fingir sucesso.
         let code = '', message = '';
         try { const j = JSON.parse(brevoText); code = j.code || ''; message = String(j.message || '').slice(0, 160); } catch (e) {}

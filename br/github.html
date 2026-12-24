@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>10 repositórios no GitHub para Data e IA (grátis) – Alessandro Falanque</title>
+<meta name="description" content="PDF gratuito: os 10 repositórios abertos no GitHub que eu indicaria hoje para começar em Data e IA, com link, para que serve, por onde começar e o projeto para publicar em cada um.">
+<meta property="og:title" content="10 repositórios no GitHub para Data e IA em 2027 (grátis)">
+<meta property="og:description" content="Microsoft, Hugging Face, DataTalksClub: a lista com link, ordem e o projeto para publicar em cada repositório.">
+<meta property="og:url" content="https://www.alessandrofalanque.com/br/github">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Alessandro Falanque">
+<meta property="og:image" content="https://www.alessandrofalanque.com/assets/og/og-github.jpg">
+<meta property="og:image:secure_url" content="https://www.alessandrofalanque.com/assets/og/og-github.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="10 repositórios no GitHub para Data e IA em 2027, material gratuito de Alessandro Falanque">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://www.alessandrofalanque.com/assets/og/og-github.jpg">
+<link rel="canonical" href="https://www.alessandrofalanque.com/br/github">
+<meta name="claude:search" content="Página de captura de e-mail do site de Alessandro Falanque: a pessoa deixa nome e e-mail para baixar o PDF gratuito com 10 repositórios do GitHub para estudar Data e IA. Mostra a lista dividida em dados e IA, quem preparou e um formulário. Depois de enviar, aparece a tela de obrigado com o botão de baixar o PDF e o convite para a call.">
+<!-- Mesmo rastreamento do resto do site -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DBY7M64D89"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-DBY7M64D89');</script>
+<script defer src="/_vercel/insights/script.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1420);--soft:light-dark(#f4f7fb,#161e2c);--ink:light-dark(#1d2633,#e7ecf3);--mute:light-dark(#566170,#a5b0bf);--h:light-dark(#3a4350,#f1f4f8);--blue:light-dark(#2d5fae,#7aa7f0);--green:light-dark(#18a957,#4fd18a);--line:light-dark(#e3e8ef,#263043);--dark:#152033;--err:light-dark(#b3261e,#ff8a80)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Poppins,Inter,sans-serif;color:var(--h);line-height:1.12;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.2vw,52px);letter-spacing:-.01em;text-wrap:balance}
+h1 b,h2 b{color:var(--blue)}
+h2{font-size:clamp(26px,3.2vw,34px);text-wrap:balance}
+h3{font-size:18px;line-height:1.25}
+p{margin:0 0 1em;max-width:66ch}
+a{color:var(--blue)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 20px}
+nav{border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;min-height:62px;gap:16px}
+.brand{font-family:Poppins;font-weight:700;color:var(--h);text-decoration:none;font-size:18px;margin-right:auto}
+nav a.back{color:var(--mute);font-size:14.5px;text-decoration:none;padding:10px 0}
+.eye{font-family:"JetBrains Mono",monospace;font-size:13px;color:var(--blue);letter-spacing:.06em;border:1px solid var(--line);display:inline-block;padding:7px 14px;border-radius:6px;margin-bottom:20px;background:var(--soft)}
+.hero{padding:56px 0;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:48px;align-items:start}
+.lead{font-size:19px;color:var(--mute)}
+.ben{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px}
+.ben li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px}
+.ben li::before{content:"✓";color:var(--green);font-weight:700;font-size:18px;line-height:1.5}
+.ben b{color:var(--h)}
+.card{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:28px}
+.cover{background:#08080a;border-top:6px solid #FFD600;color:#fff;border-radius:10px;padding:22px 22px 18px;margin-bottom:22px}
+.cover .t{font-family:Poppins;font-weight:700;font-size:26px;line-height:1.05;text-transform:uppercase}
+.cover .t span{color:#FFD600}
+.cover .s{font-size:13px;color:#b9bec8;margin-top:8px}
+form{display:grid;gap:14px}
+label{font-weight:600;font-size:14.5px;color:var(--h);display:grid;gap:6px}
+input[type=text],input[type=email]{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;width:100%}
+input:focus{outline:2px solid var(--blue);outline-offset:1px;border-color:var(--blue)}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+button{font-family:"JetBrains Mono",monospace;font-size:15px;font-weight:500;min-height:52px;border-radius:8px;border:2px solid var(--green);background:var(--green);color:#fff;cursor:pointer;box-shadow:0 0 0 5px color-mix(in srgb,var(--green) 16%,transparent)}
+button:disabled{opacity:.6;cursor:wait}
+.fine{font-size:13px;color:var(--mute);margin:0}
+.msg{font-size:14px;color:var(--err);margin:0;min-height:0}
+section{padding:56px 0;border-top:1px solid var(--line)}
+section.tint{background:var(--soft)}
+.stages{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));counter-reset:s}
+.stages li{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:18px 18px 16px;counter-increment:s}
+.stages li::before{content:counter(s);display:block;font-family:"JetBrains Mono",monospace;font-size:12.5px;color:var(--blue);letter-spacing:.05em;margin-bottom:6px}
+.stages p{margin:0;font-size:15px;color:var(--mute)}
+.qs{margin:20px 0 0;padding-left:22px;display:grid;gap:8px}
+.mentor{display:grid;grid-template-columns:auto minmax(0,1fr);gap:22px;align-items:center}
+.av{width:84px;height:84px;border-radius:50%;background:var(--blue);color:#fff;display:grid;place-items:center;font-family:Poppins;font-weight:700;font-size:28px}
+.again{text-align:center}
+.again .btn{display:inline-flex;align-items:center;min-height:52px;padding:12px 26px;border-radius:8px;background:var(--green);color:#fff;text-decoration:none;font-family:"JetBrains Mono",monospace;margin-top:8px}
+footer{padding:32px 0;text-align:center;color:var(--mute);font-size:13.5px;border-top:1px solid var(--line)}
+/* tela de obrigado */
+#ok{display:none;padding:64px 0}
+body.done #main{display:none}body.done #ok{display:block}
+.ok{max-width:720px;margin:0 auto;text-align:center}
+.ok p{margin-left:auto;margin-right:auto}
+.dl{display:inline-flex;align-items:center;gap:10px;min-height:56px;padding:14px 28px;border-radius:8px;background:var(--green);color:#fff;text-decoration:none;font-family:"JetBrains Mono",monospace;font-size:15.5px;margin:10px 0 8px}
+.next{margin-top:40px;text-align:left;background:var(--dark);color:#d7deea;border-radius:18px;padding:30px}
+.next h2{color:#fff;font-size:26px}
+.next .btn{display:inline-flex;align-items:center;min-height:50px;padding:12px 22px;border-radius:8px;border:2px solid #FFD600;color:#fff;text-decoration:none;font-family:"JetBrains Mono",monospace;font-size:14.5px}
+@media(max-width:860px){.hero{grid-template-columns:minmax(0,1fr);padding-top:36px;gap:32px}}
+@media(max-width:520px){.mentor{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="brand" href="/br">Alessandro Falanque</a><a class="back" href="/br">Voltar ao site</a></div></nav>
+
+<div id="main">
+<div class="wrap hero">
+  <div>
+    <span class="eye">MATERIAL GRATUITO · PDF</span>
+    <h1>10 repositórios <b>no GitHub</b> para Data e IA em 2027</h1>
+    <p class="lead">Você não precisa de mais um curso caro. Precisa de um repositório, uma ordem e um projeto publicado.</p>
+    <ul class="ben">
+      <li><span><b>Os 10 links, gratuitos e abertos.</b> Microsoft, Hugging Face e DataTalksClub, divididos entre dados e IA.</span></li>
+      <li><span><b>Por onde começar no seu caso.</b> Uma ordem para quem quer Data Engineer, para quem quer AI Engineer e para quem está começando do zero.</span></li>
+      <li><span><b>O projeto para publicar em cada um.</b> Porque recrutador não vê o que você salvou. Vê o que você entregou.</span></li>
+    </ul>
+  </div>
+  <div class="card" id="form">
+    <div class="cover" aria-hidden="true"><div class="t">10 repositórios <span>no GitHub</span></div><div class="s">Dados + IA · links · ordem · projeto para publicar</div></div>
+    <h2 style="font-size:22px;margin-bottom:6px">Receba o PDF agora</h2>
+    <p class="fine" style="margin-bottom:16px">Você baixa na hora, aqui mesmo.</p>
+    <form class="lead-form" novalidate>
+      <label>Primeiro nome<input type="text" name="FIRSTNAME" autocomplete="given-name" required maxlength="60"></label>
+      <label>Seu melhor e-mail<input type="email" name="EMAIL" autocomplete="email" required maxlength="120"></label>
+      <button type="submit">QUERO OS 10 LINKS</button>
+      <p class="msg" role="alert"></p>
+      <p class="fine">Você também passa a receber meus e-mails sobre carreira em Data e IA. Sem spam, e dá para sair com um clique.</p>
+    </form>
+  </div>
+</div>
+
+<section class="tint"><div class="wrap">
+  <h2>O que tem dentro</h2>
+  <p>4 repositórios de dados e 6 de IA, cada um com o link, para que serve e o projeto que vale publicar quando terminar.</p>
+  <ol class="stages">
+    <li><h3>Data-Science-For-Beginners</h3><p>Microsoft · a base de dados e Python</p></li>
+    <li><h3>data-engineering-zoomcamp</h3><p>DataTalksClub · pipeline de ponta a ponta</p></li>
+    <li><h3>data-engineer-handbook</h3><p>DataExpert-io · o mapa da área</p></li>
+    <li><h3>system-design-primer</h3><p>donnemartin · a entrevista de arquitetura</p></li>
+    <li><h3>generative-ai-for-beginners</h3><p>Microsoft · fundamentos de IA generativa</p></li>
+    <li><h3>llm-zoomcamp</h3><p>DataTalksClub · RAG na prática</p></li>
+    <li><h3>RAG_Techniques</h3><p>NirDiamant · quando o RAG simples falha</p></li>
+    <li><h3>ai-agents-for-beginners</h3><p>Microsoft · primeiros agentes</p></li>
+    <li><h3>agents-course</h3><p>Hugging Face · agentes com mais profundidade</p></li>
+    <li><h3>mlops-zoomcamp</h3><p>DataTalksClub · levar para produção</p></li>
+  </ol>
+</div></section>
+
+<section><div class="wrap">
+  <div class="mentor card"><div class="av">AF</div><div><h3>Quem preparou</h3><p style="margin:0">Alessandro Falanque, Head of Data &amp; AI Strategy em Sydney, com passagem por AWS, Google Cloud Partner e Accenture. Mais de 25 anos em dados e tecnologia, já treinou, contratou e mentorou mais de 250 profissionais e hoje entrevista gente para times de Data e IA. Autor de "Rumo ao Sucesso: AWS Cloud Engineer".</p></div></div>
+</div></section>
+
+<section class="tint"><div class="wrap again">
+  <h2>Escolha 1 e comece hoje</h2>
+  <p style="margin:0 auto 6px">É grátis e leva 20 segundos.</p>
+  <a class="btn" href="#form">RECEBER O PDF</a>
+</div></section>
+</div>
+
+<!-- Tela de obrigado (aparece depois do envio; também abre direto com ?ok=1) -->
+<div id="ok"><div class="wrap ok">
+  <span class="eye">TUDO CERTO</span>
+  <h1 id="ok-title">Os 10 links são seus.</h1>
+  <p class="lead">Baixe agora e guarde. No PDF tem por onde começar no seu caso.</p>
+  <a class="dl" href="/materiais/10_Repositorios_GitHub_Data_IA_2027.pdf" download>BAIXAR OS 10 LINKS (PDF) ↓</a>
+  <p class="fine">Não abra os 10 hoje. Escolha 1, termine e publique o que construiu.</p>
+  <div class="next">
+    <h2>Quer saber qual escolher no seu caso?</h2>
+    <p>Em 30 minutos de call eu olho o seu currículo e a vaga que você quer, e te digo qual repositório atacar primeiro e o que está travando você hoje: currículo, entrevista ou projeto.</p>
+    <a class="btn" href="https://calendly.com/afalanque/30-minutes-meeting?utm_source=site&utm_medium=obrigado&utm_campaign=repos_github">AGENDAR MINHA CALL DE 30 MIN</a>
+    <p class="fine" style="color:#a9b4c6;margin-top:14px">Prefere o LinkedIn? Me adiciona e me chama no inbox com a palavra GITHUB.</p>
+  </div>
+</div></div>
+
+<footer>© 2026 Alessandro Falanque · <a href="/br">alessandrofalanque.com</a></footer>
+
+<script>
+// Envia para /api/book-signup (mesma função do livro), que grava o contato no Brevo
+// (tipo repos_github, lista BREVO_LIST_REPOS_PT). Fora do site (prévia), só mostra a tela de obrigado.
+var API = '/api/book-signup';
+(function(){
+  var body = document.body;
+  function showOk(name){
+    if(name){ document.getElementById('ok-title').textContent = name + ', os 10 links são seus.'; }
+    body.classList.add('done'); window.scrollTo(0,0);
+  }
+  if(/[?&]ok=1/.test(location.search)) showOk('');
+  var form = document.querySelector('.lead-form');
+  var msg = form.querySelector('.msg'), btn = form.querySelector('button');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = form.FIRSTNAME.value.trim(), email = form.EMAIL.value.trim();
+    msg.textContent = '';
+    if(!name){ msg.textContent = 'Escreva o seu primeiro nome.'; form.FIRSTNAME.focus(); return; }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){ msg.textContent = 'Confira o seu e-mail.'; form.EMAIL.focus(); return; }
+    btn.disabled = true; btn.textContent = 'ENVIANDO...';
+    if(window.gtag) gtag('event','generate_lead',{lead_source:'repos_github'});
+    if(!/alessandrofalanque\.com$/.test(location.hostname)){ showOk(name); return; } // prévia
+    fetch(API, {method:'POST', headers:{'Content-Type':'application/json'},
+      body: JSON.stringify({nome:name, email:email, idioma:'pt-br', tipo:'repos_github'})})
+      .then(function(r){ return r.json().catch(function(){ return {}; }).then(function(j){
+        if(r.ok){ showOk(name); return; }
+        btn.disabled = false; btn.textContent = 'QUERO OS 10 LINKS';
+        if(j.error === 'invalid_email'){ msg.textContent = 'Esse e-mail não parece válido. Confira e use um e-mail que você acessa, para receber as próximas listas.'; form.EMAIL.focus(); }
+        else msg.textContent = 'Não consegui enviar. Tente de novo em alguns segundos.';
+      }); })
+      .catch(function(){ btn.disabled = false; btn.textContent = 'QUERO OS 10 LINKS'; msg.textContent = 'Não consegui enviar. Tente de novo em alguns segundos.'; });
+  });
+})();
+</script>
+</body>
+</html>
